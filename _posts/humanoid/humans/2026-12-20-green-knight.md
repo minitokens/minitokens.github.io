@@ -1,7 +1,7 @@
 ---
 title:  "Green Knight"
 metadate: "hide"
-categories: [ Humans, Fighters, 3D Print ]
+categories: [ Humans, Fighters, 3dPrints ]
 image: "/assets/images/minis/humanoid/humans/GreenKnight.png"
 visit: "https://archon-studio.com/"
 ---
